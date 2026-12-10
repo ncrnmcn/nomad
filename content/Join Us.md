@@ -9,7 +9,7 @@ dg-publish: true
 date created:
 date modified:
 ---
-Du hast donnerstagabends nichts vor und wolltest schon immer mal Pen & Paper spielen? Du kannst dir kaum etwas Schöneres vorstellen, als mit anderen gemeinsam abstruse Abenteuer von höchst fragwürdiger Moral zu erleben?
+Du hast mittwochabends nichts vor und wolltest schon immer mal Pen & Paper spielen? Du kannst dir kaum etwas Schöneres vorstellen, als mit anderen gemeinsam abstruse Abenteuer von höchst fragwürdiger Moral zu erleben?
 
 Das trifft sich gut — denn Hirschaids bedenklichste Rollenspielgruppe sucht Verstärkung.
 
